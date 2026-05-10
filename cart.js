@@ -193,7 +193,7 @@ function placeOrder(){
         return;
     }
 
-    if(!/^\\d{10}$/.test(phone)){
+    if(!/^\d{10}$/.test(phone)){
 
         orderMessage.style.color = "red";
 
@@ -203,7 +203,7 @@ function placeOrder(){
         return;
     }
 
-    if(!/^\\d{6}$/.test(pincode)){
+    if(!/^\d{6}$/.test(pincode)){
 
         orderMessage.style.color = "red";
 
