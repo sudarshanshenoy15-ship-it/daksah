@@ -1,0 +1,150 @@
+.main-banner{
+    height:500px;
+    background:url("images/hair oil.jpeg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.banner-content{
+    background:rgba(255,255,255,0.85);
+    padding:40px;
+    border-radius:12px;
+    max-width:700px;
+}
+
+.banner-content h2{
+    font-size:45px;
+    color:#2f5d34;
+    margin-bottom:20px;
+}
+
+.banner-content p{
+    font-size:18px;
+    color:#444;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.shop-btn{
+    text-decoration:none;
+    background:#2f5d34;
+    color:white;
+    padding:14px 28px;
+    border-radius:8px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.shop-btn:hover{
+    background:#24492a;
+}
+
+.best-selling{
+    padding:70px 10%;
+    text-align:center;
+}
+
+.best-selling h2{
+    font-size:38px;
+    color:#2f5d34;
+    margin-bottom:50px;
+}
+
+.products-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.product-card{
+    width:250px;
+    background:#f5f5f5;
+    border-radius:12px;
+    overflow:hidden;
+    text-decoration:none;
+    color:black;
+    transition:0.3s;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.product-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    margin-top:20px;
+    color:#2f5d34;
+}
+
+.product-card p{
+    margin:15px 0 25px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.why-us{
+    padding:70px 10%;
+    background:#f7faf7;
+    text-align:center;
+}
+
+.why-us h2{
+    font-size:38px;
+    color:#2f5d34;
+    margin-bottom:50px;
+}
+
+.features{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.feature-box{
+    width:300px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.feature-box h3{
+    color:#2f5d34;
+    margin-bottom:20px;
+}
+
+.feature-box p{
+    color:#555;
+    line-height:1.7;
+}
+
+@media(max-width:768px){
+
+    .banner-content h2{
+        font-size:32px;
+    }
+
+    .products-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .features{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}

@@ -1,0 +1,114 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #f8f8f3;
+}
+
+main {
+    flex: 1;
+}
+
+.hero {
+    background-color: #a3c55a;
+    text-align: center;
+    padding: 10px;
+}
+
+.hero p {
+    margin: 0;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: black;
+    padding: 8px;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 15px;
+    margin: 5px;
+}
+
+nav a:hover {
+    color: #1b512d;
+}
+
+h1 {
+    text-align: center;
+}
+
+.footer {
+    background-color: #a3c55a;
+    text-align: center;
+    padding: 10px;
+}
+
+.policy a {
+    color: black;
+    padding: 8px;
+    text-decoration: none;
+}
+
+.policy a:hover {
+    color: #1b512d;
+}
+
+#contact a {
+    text-decoration: none;
+    color: black;
+}
+
+#contact a:hover {
+    color: #1b512d;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.logo img {
+    height: 60px;
+    width: auto;
+}
+
+.header-top h1 {
+    margin: 0;
+    text-align: center;
+    flex: 1;
+}
+
+.logo {
+    flex: 1;
+}
+
+.header-top h1 {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+}
+
+.iconsGrouped {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+nav .active{
+    background-color:#a3c55a;
+    color:#1b512d;
+    font-weight:bold;
+}

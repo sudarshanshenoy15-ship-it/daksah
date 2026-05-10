@@ -1,0 +1,21 @@
+.policy-page{
+    padding:60px 10%;
+    line-height:1.9;
+}
+
+.policy-page h2{
+    color:#2f5d34;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.policy-page h3{
+    color:#2f5d34;
+    margin-top:35px;
+    margin-bottom:10px;
+}
+
+.policy-page p{
+    color:#444;
+    font-size:18px;
+}

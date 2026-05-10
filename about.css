@@ -1,0 +1,118 @@
+/* ABOUT PAGE MAIN CONTAINER */
+
+.about-page {
+    padding: 40px 80px;
+    background-color: #f8f8f3;
+    color: #222;
+    line-height: 1.8;
+}
+
+
+/* HERO SECTION */
+
+.about-hero {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #e7f0cf;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    margin-top: 20px;
+    background-image: url("images/ChatGPT Image Apr 29, 2026, 08_27_48 PM.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.about-hero h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.about-hero p {
+    font-size: 20px;
+    font-style: italic;
+    color: white;
+}
+
+
+/* CONTENT SECTIONS */
+
+.about-section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+
+/* SECTION HEADINGS */
+
+.about-section h2 {
+    color: #1b512d;
+    margin-bottom: 20px;
+    font-size: 30px;
+    border-left: 5px solid #a3c55a;
+    padding-left: 12px;
+}
+
+
+/* PARAGRAPHS */
+
+.about-section p {
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+
+/* LISTS */
+
+.about-section ul {
+    padding-left: 20px;
+}
+
+
+/* LIST ITEMS */
+
+.about-section li {
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+
+/* HOVER EFFECT */
+
+.about-section:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .about-page {
+        padding: 20px;
+    }
+    .about-hero h2 {
+        font-size: 28px;
+    }
+    .about-hero p {
+        font-size: 16px;
+    }
+    .about-section {
+        padding: 20px;
+    }
+    .about-section h2 {
+        font-size: 24px;
+    }
+}
+
+.about-section {
+    padding: 20px;
+}
+
+.about-section h2 {
+    font-size: 24px;
+}
